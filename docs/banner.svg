@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="Linux Disk Analyzer: see what fills a folder, as a sunburst chart and as a table">
+  <rect width="1200" height="300" rx="24" fill="#302E2D"/>
+  <!-- A sunburst like the one in the app: folders inside, their contents outside -->
+  <g stroke="#302E2D" stroke-width="2">
+    <path fill="#B1C900" d="M150.0 74.0A76 76 0 0 1 207.1 99.8L180.0 123.6A40 40 0 0 0 150.0 110.0Z"/>
+    <path fill="#C8DC3C" d="M150.0 38.0A112 112 0 0 1 206.2 53.1L189.1 82.5A78 78 0 0 0 150.0 72.0Z"/>
+    <path fill="#DCE97F" d="M206.2 53.1A112 112 0 0 1 209.2 54.9L191.2 83.8A78 78 0 0 0 189.1 82.5Z"/>
+    <path fill="#C8DC3C" d="M209.2 54.9A112 112 0 0 1 234.1 76.0L208.6 98.5A78 78 0 0 0 191.2 83.8Z"/>
+    <path fill="#8FA300" d="M207.1 99.8A76 76 0 0 1 224.2 133.5L189.0 141.3A40 40 0 0 0 180.0 123.6Z"/>
+    <path fill="#A7BC1A" d="M234.1 76.0A112 112 0 0 1 246.0 92.3L216.9 109.8A78 78 0 0 0 208.6 98.5Z"/>
+    <path fill="#BFD14A" d="M246.0 92.3A112 112 0 0 1 259.3 125.7L226.1 133.1A78 78 0 0 0 216.9 109.8Z"/>
+    <path fill="#D7E65A" d="M224.2 133.5A76 76 0 0 1 187.3 216.2L169.6 184.8A40 40 0 0 0 189.0 141.3Z"/>
+    <path fill="#E3EE8A" d="M259.3 125.7A112 112 0 0 1 256.2 185.4L224.0 174.7A78 78 0 0 0 226.1 133.1Z"/>
+    <path fill="#EDF5B0" d="M256.2 185.4A112 112 0 0 1 205.0 247.6L188.3 217.9A78 78 0 0 0 224.0 174.7Z"/>
+    <path fill="#6F7F00" d="M187.3 216.2A76 76 0 0 1 74.5 141.3L110.3 145.4A40 40 0 0 0 169.6 184.8Z"/>
+    <path fill="#8A9C10" d="M205.0 247.6A112 112 0 0 1 73.9 232.1L97.0 207.2A78 78 0 0 0 188.3 217.9Z"/>
+    <path fill="#A3B531" d="M73.9 232.1A112 112 0 0 1 38.7 137.2L72.5 141.1A78 78 0 0 0 97.0 207.2Z"/>
+    <path fill="#C1D62B" d="M74.5 141.3A76 76 0 0 1 150.0 74.0L150.0 110.0A40 40 0 0 0 110.3 145.4Z"/>
+    <path fill="#D0E155" d="M38.7 137.2A112 112 0 0 1 52.8 94.3L82.3 111.2A78 78 0 0 0 72.5 141.1Z"/>
+    <path fill="#DFEB86" d="M52.8 94.3A112 112 0 0 1 150.0 38.0L150.0 72.0A78 78 0 0 0 82.3 111.2Z"/>
+  </g>
+  <text x="310" y="128" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="600" fill="#FFFFFF">Linux <tspan fill="#B1C900">Disk Analyzer</tspan></text>
+  <text x="312" y="178" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="27" fill="#D9D7D5">See what fills a folder, as a sunburst chart and as a table.</text>
+  <g font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" font-size="20">
+    <rect x="312" y="212" width="150" height="38" rx="19" fill="#46433F"/><text x="387" y="238" text-anchor="middle" fill="#FFFFFF">Rust</text>
+    <rect x="474" y="212" width="150" height="38" rx="19" fill="#46433F"/><text x="549" y="238" text-anchor="middle" fill="#FFFFFF">Tauri</text>
+    <rect x="636" y="212" width="170" height="38" rx="19" fill="#46433F"/><text x="721" y="238" text-anchor="middle" fill="#FFFFFF">JavaScript</text>
+  </g>
+</svg>
