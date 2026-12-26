@@ -1,8 +1,13 @@
-<!DOCTYPE html>
+<!doctype html>
+<!--
+  Start page: the title, a moving background and the button that opens main.html.
+-->
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Libraries, loaded from a CDN -->
     <script src="https://unpkg.com/d3"></script>
     <script src="https://unpkg.com/sunburst-chart"></script>
     <link
@@ -20,13 +25,16 @@
       src="https://unpkg.com/tabulator-tables@5.4.3/dist/js/tabulator.min.js"
     ></script>
     <style>
+      /* ---------- Page ---------- */
       body,
       html {
         height: 100%;
-        background-repeat: no-repeat; /*background-image: linear-gradient(rgb(12, 97, 33),rgb(104, 145, 162));*/
+        background-repeat: no-repeat;
         background: black;
         position: relative;
       }
+
+      /* ---------- Box with the title and the button ---------- */
       #login-box {
         position: absolute;
         top: 150px;
@@ -85,6 +93,8 @@
         background: rgba(48, 46, 45, 1);
         border-color: #b1c900;
       }
+
+      /* ---------- Moving background ---------- */
       #particles-js {
         width: 100%;
         height: 100%;
@@ -97,6 +107,7 @@
     </style>
   </head>
   <body>
+    <!-- Title and start button -->
     <div class="container">
       <div id="login-box">
         <div class="logo">
@@ -116,17 +127,20 @@
         </div>
       </div>
     </div>
+
+    <!-- particles.js draws into this element -->
     <div id="particles-js"></div>
-    <!-- partial -->
-    <!-- <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.0/css/bootstrap.min.css"></script> -->
+
     <script src="https://code.jquery.com/jquery-1.11.1.min.js"></script>
     <script src="./script.js"></script>
 
+    <!-- Loads particles.js and starts the background -->
     <script>
       $.getScript(
         "https://cdnjs.cloudflare.com/ajax/libs/particles.js/2.0.0/particles.min.js",
         function () {
           particlesJS("particles-js", {
+            // The dots: how many, what they look like, how they move
             particles: {
               number: {
                 value: 100,
@@ -193,6 +207,7 @@
                 },
               },
             },
+            // Dots avoid the mouse pointer, a click adds more of them
             interactivity: {
               detect_on: "canvas",
               events: {
@@ -244,54 +259,5 @@
         }
       );
     </script>
-
-    <!-- <script>
-      function reset() {
-        location.reload();
-      }
-      var x;
-      counter = 0;
-      async function myFunction() {
-        if (!counter) x = document.getElementById("myText").value;
-        counter++;
-        console.log("de7k");
-        const invoke = window.__TAURI__.invoke;
-        var y;
-        y = await invoke("my_custom_command", { invokeMessage: x });
-        let jsonData = JSON.stringify(y);
-        const obj = JSON.parse(y);
-        data = obj;
-        const color = d3.scaleOrdinal(d3.schemePaired);
-        var viz_s = document.querySelector(".sunburst-viz");
-        if (viz_s != null) {
-          viz_s.remove();
-        }
-        Sunburst()
-          .data(data)
-          .size("value")
-          .color((d) => color(d.name))
-          .showLabels(true)
-          .tooltipContent((d, node) => `Size: <i>${node.value / 1024}</i> KB`)
-          .radiusScaleExponent(1)(document.getElementById("chart"));
-        var data_table = [];
-        data_table.push(data);
-        var table = new Tabulator("#example-table", {
-          data: data_table, //assign data to table
-          layout: "fitColumns", //fit columns to width of table (optional)
-          autoColumns: true,
-          dataTree: true,
-          dataTreeChildField: "children", //look for the child row data array in the childRows field
-        });
-        table.on("rowDblClick", function (e, row) {
-          var dumy = row.getData().absolute_path;
-          console.log(dumy);
-          invoke("delete", { path: dumy });
-        });
-        table.on("rowClick", function (e, row) {
-          x = row.getData().relative_path;
-          myFunction();
-        });
-      }
-    </script> -->
   </body>
 </html>
