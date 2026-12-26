@@ -1,0 +1,2 @@
+# Leave the archive out of the language statistics on GitHub.
+archive/** linguist-vendored
